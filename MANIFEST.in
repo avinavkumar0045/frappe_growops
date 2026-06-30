@@ -1,0 +1,19 @@
+include MANIFEST.in
+include README.md
+include license.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include frappe_growops *.css
+recursive-include frappe_growops *.csv
+recursive-include frappe_growops *.html
+recursive-include frappe_growops *.ico
+recursive-include frappe_growops *.js
+recursive-include frappe_growops *.json
+recursive-include frappe_growops *.md
+recursive-include frappe_growops *.png
+recursive-include frappe_growops *.py
+recursive-include frappe_growops *.svg
+recursive-include frappe_growops *.txt
+recursive-exclude frappe_growops *.pyc

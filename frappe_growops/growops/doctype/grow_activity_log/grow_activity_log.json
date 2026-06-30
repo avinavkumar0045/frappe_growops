@@ -1,0 +1,140 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:GAL-{#####}",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "activity_date",
+  "production_site",
+  "production_unit",
+  "grow_batch",
+  "stage_name",
+  "activity_type",
+  "activity_status",
+  "performed_by",
+  "duration_minutes",
+  "qty_observed",
+  "linked_batch_task",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "activity_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Activity Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "production_site",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Production Site",
+   "options": "Production Site"
+  },
+  {
+   "fieldname": "production_unit",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Production Unit",
+   "options": "Production Unit"
+  },
+  {
+   "fieldname": "grow_batch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Grow Batch",
+   "options": "Grow Batch"
+  },
+  {
+   "fieldname": "stage_name",
+   "fieldtype": "Data",
+   "label": "Stage Name"
+  },
+  {
+   "fieldname": "activity_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Activity Type",
+   "options": "\nInspection\nWatering\nFeeding\nTreatment\nTransfer\nQuality Check\nLoss Update\nOutput Update\nHarvest\nGeneral Update",
+   "reqd": 1
+  },
+  {
+   "fieldname": "activity_status",
+   "fieldtype": "Select",
+   "label": "Activity Status",
+   "options": "\nCompleted\nPartially Completed\nSkipped\nIssue Reported",
+   "reqd": 1
+  },
+  {
+   "fieldname": "performed_by",
+   "fieldtype": "Link",
+   "label": "Performed By",
+   "options": "User"
+  },
+  {
+   "fieldname": "duration_minutes",
+   "fieldtype": "Int",
+   "label": "Duration (Minutes)"
+  },
+  {
+   "fieldname": "qty_observed",
+   "fieldtype": "Float",
+   "label": "Observed Qty"
+  },
+  {
+   "fieldname": "linked_batch_task",
+   "fieldtype": "Data",
+   "label": "Linked Batch Task Row"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "module": "GrowOps",
+ "name": "Grow Activity Log",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "grow_batch,activity_type,stage_name",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

@@ -1,0 +1,452 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:GP-{#####}",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "overview_tab",
+  "vertical",
+  "company",
+  "production_site",
+  "planned_date",
+  "column_break_main",
+  "status",
+  "batch_creation_status",
+  "overview_metrics_section",
+  "execution_progress_pct",
+  "total_planned_qty",
+  "total_actual_sown_qty",
+  "total_ready_qty",
+  "total_loss_qty",
+  "total_trays_required",
+  "total_tray_shortage",
+  "total_linked_batches",
+  "active_batches",
+  "ready_batches",
+  "delayed_batches",
+  "material_shortage_count",
+  "overview_dashboard_section",
+  "overview_html",
+  "demand_tab",
+  "items_section",
+  "plan_entry_help",
+  "items",
+  "references_section",
+  "item_references",
+  "filters_section",
+  "item_code",
+  "customer",
+  "column_break_filters",
+  "from_date",
+  "to_date",
+  "from_delivery_date",
+  "to_delivery_date",
+  "sales_orders_section",
+  "get_sales_orders",
+  "sales_orders",
+  "get_items",
+  "combine_items",
+  "capacity_tab",
+  "capacity_section",
+  "capacity_html",
+  "linked_batches_tab",
+  "linked_batches_section",
+  "linked_batches_html",
+  "materials_tab",
+  "materials_section",
+  "planned_materials",
+  "procurement_tab",
+  "procurement_section",
+  "procurement_html",
+  "material_requests",
+  "exceptions_tab",
+  "exceptions_section",
+  "exceptions_html",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "vertical",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Vertical",
+   "options": "Nursery\nTissue Culture\nProtected Cultivation\nSoilless Cultivation\nAquaculture\nSericulture\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "production_site",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Production Site",
+   "options": "Production Site",
+   "reqd": 1
+  },
+  {
+   "fieldname": "planned_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Planned Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_main",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Plan State",
+   "options": "Planning\nReady for Release\nReleased\nIn Progress\nPartially Ready\nCompleted\nClosed\nOn Hold\nCancelled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "batch_creation_status",
+   "fieldtype": "Select",
+   "label": "Batch Progress",
+   "options": "Not Started\nCompleted",
+   "read_only": 1
+  },
+  {
+   "fieldname": "overview_metrics_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "execution_progress_pct",
+   "fieldtype": "Percent",
+   "hidden": 1,
+   "label": "Execution Progress",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_actual_sown_qty",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Actual Sown Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_ready_qty",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Ready Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_loss_qty",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Loss Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_trays_required",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Nursery Trays Required",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_tray_shortage",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Nursery Tray Shortage",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_linked_batches",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Total Linked Batches",
+   "read_only": 1
+  },
+  {
+   "fieldname": "active_batches",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Active Batches",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ready_batches",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Ready Batches",
+   "read_only": 1
+  },
+  {
+   "fieldname": "delayed_batches",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Delayed Batches",
+   "read_only": 1
+  },
+  {
+   "fieldname": "material_shortage_count",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Material Shortages",
+   "read_only": 1
+  },
+  {
+   "fieldname": "overview_dashboard_section",
+   "fieldtype": "Section Break",
+   "label": "Execution Snapshot"
+  },
+  {
+   "fieldname": "overview_html",
+   "fieldtype": "HTML",
+   "label": "Overview Dashboard"
+  },
+  {
+   "fieldname": "demand_tab",
+   "fieldtype": "Tab Break",
+   "label": "Planning"
+  },
+  {
+   "fieldname": "items_section",
+   "fieldtype": "Section Break",
+   "label": "Plan Lines"
+  },
+  {
+   "fieldname": "get_items",
+   "fieldtype": "Button",
+   "label": "Add Selected Sales Order Items"
+  },
+  {
+   "default": "1",
+   "fieldname": "combine_items",
+   "fieldtype": "Check",
+   "label": "Merge Same Item + Date Rows"
+  },
+  {
+   "fieldname": "plan_entry_help",
+   "fieldtype": "HTML",
+   "label": "Planning Entry Help"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Plan Lines",
+   "options": "Grow Plan Line",
+   "reqd": 1
+  },
+  {
+   "fieldname": "references_section",
+   "fieldtype": "Section Break",
+   "label": "Sales Order Links"
+  },
+  {
+   "fieldname": "item_references",
+   "fieldtype": "Table",
+   "label": "Sales Order Links",
+   "options": "Grow Plan Allocation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "filters_section",
+   "fieldtype": "Section Break",
+   "label": "Optional Sales Order Import"
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "ERPNext Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "column_break_filters",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Order Date"
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Order Date"
+  },
+  {
+   "fieldname": "from_delivery_date",
+   "fieldtype": "Date",
+   "label": "From Delivery Date"
+  },
+  {
+   "fieldname": "to_delivery_date",
+   "fieldtype": "Date",
+   "label": "To Delivery Date"
+  },
+  {
+   "fieldname": "sales_orders_section",
+   "fieldtype": "Section Break",
+   "label": "Sales Orders To Import"
+  },
+  {
+   "fieldname": "get_sales_orders",
+   "fieldtype": "Button",
+   "label": "Find Sales Orders"
+  },
+  {
+   "fieldname": "sales_orders",
+   "fieldtype": "Table",
+   "label": "Matching Sales Orders",
+   "options": "Grow Plan Demand"
+  },
+  {
+   "fieldname": "capacity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Capacity Checks"
+  },
+  {
+   "fieldname": "capacity_section",
+   "fieldtype": "Section Break",
+   "label": "Capacity Checks"
+  },
+  {
+   "fieldname": "capacity_html",
+   "fieldtype": "HTML",
+   "label": "Capacity Checks"
+  },
+  {
+   "fieldname": "linked_batches_tab",
+   "fieldtype": "Tab Break",
+   "label": "Linked Batches"
+  },
+  {
+   "fieldname": "linked_batches_section",
+   "fieldtype": "Section Break",
+   "label": "Linked Grow Batches"
+  },
+  {
+   "fieldname": "linked_batches_html",
+   "fieldtype": "HTML",
+   "label": "Linked Batches"
+  },
+  {
+   "fieldname": "materials_tab",
+   "fieldtype": "Tab Break",
+   "label": "Materials"
+  },
+  {
+   "fieldname": "materials_section",
+   "fieldtype": "Section Break",
+   "label": "Planned Materials"
+  },
+  {
+   "fieldname": "planned_materials",
+   "fieldtype": "Table",
+   "label": "Planned Materials",
+   "options": "Grow Plan Input",
+   "read_only": 1
+  },
+  {
+   "fieldname": "procurement_tab",
+   "fieldtype": "Tab Break",
+   "label": "Procurement"
+  },
+  {
+   "fieldname": "procurement_section",
+   "fieldtype": "Section Break",
+   "label": "Material Requests"
+  },
+  {
+   "fieldname": "procurement_html",
+   "fieldtype": "HTML",
+   "label": "Procurement Summary"
+  },
+  {
+   "fieldname": "material_requests",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "label": "Linked Material Requests",
+   "options": "Grow Plan Material Request",
+   "read_only": 1
+  },
+  {
+   "fieldname": "exceptions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Exceptions"
+  },
+  {
+   "fieldname": "exceptions_section",
+   "fieldtype": "Section Break",
+   "label": "Planning Exceptions"
+  },
+  {
+   "fieldname": "exceptions_html",
+   "fieldtype": "HTML",
+   "label": "Exceptions"
+  },
+  {
+   "fieldname": "total_planned_qty",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Planned Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "is_submittable": 1,
+ "module": "GrowOps",
+ "name": "Grow Plan",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "cancel": 1,
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

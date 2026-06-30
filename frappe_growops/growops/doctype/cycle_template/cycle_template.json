@@ -1,0 +1,246 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "doctype": "DocType",
+ "document_type": "Setup",
+ "engine": "InnoDB",
+ "field_order": [
+  "overview_tab",
+  "identity_section",
+  "vertical",
+  "company",
+  "template_name",
+  "column_break_identity",
+  "commodity",
+  "variant",
+  "output_section",
+  "output_item",
+  "reference_output_qty",
+  "column_break_output",
+  "output_uom",
+  "total_duration_days",
+  "tray_tab",
+  "tray_section",
+  "tray_item",
+  "tray_hold_days",
+  "tray_release_stage",
+  "is_active",
+  "description",
+  "stages_tab",
+  "stages_section",
+  "stages",
+  "tasks_tab",
+  "tasks_section",
+  "tasks",
+  "inputs_tab",
+  "inputs_section",
+  "inputs"
+ ],
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "identity_section",
+   "fieldtype": "Section Break",
+   "label": "Identity"
+  },
+  {
+   "fieldname": "vertical",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Vertical",
+   "options": "Nursery\nTissue Culture\nProtected Cultivation\nSoilless Cultivation\nAquaculture\nSericulture\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Template Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_identity",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "commodity",
+   "fieldtype": "Link",
+   "label": "Crop",
+   "options": "Commodity"
+  },
+  {
+   "fieldname": "variant",
+   "fieldtype": "Link",
+   "label": "Variety",
+   "options": "Variant"
+  },
+  {
+   "fieldname": "output_section",
+   "fieldtype": "Section Break",
+   "label": "Output Planning"
+  },
+  {
+   "fieldname": "output_item",
+   "fieldtype": "Link",
+   "label": "Output Item",
+   "options": "Item"
+  },
+  {
+   "default": "1",
+   "fieldname": "reference_output_qty",
+   "fieldtype": "Float",
+   "label": "Reference Output Qty",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_output",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "output_uom",
+   "fieldtype": "Link",
+   "label": "Output UOM",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "total_duration_days",
+   "fieldtype": "Int",
+   "label": "Total Duration (Days)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tray_tab",
+   "fieldtype": "Tab Break",
+   "label": "Nursery Tray Strategy"
+  },
+  {
+   "fieldname": "tray_section",
+   "fieldtype": "Section Break",
+   "label": "Nursery Tray Rules"
+  },
+  {
+   "fieldname": "tray_item",
+   "fieldtype": "Link",
+   "label": "Nursery Tray Item",
+   "options": "Item"
+  },
+  {
+   "default": "0",
+   "fieldname": "tray_hold_days",
+   "fieldtype": "Int",
+   "label": "Nursery Tray Hold Days"
+  },
+  {
+   "fieldname": "tray_release_stage",
+   "fieldtype": "Data",
+   "label": "Nursery Tray Release Stage"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "stages_tab",
+   "fieldtype": "Tab Break",
+   "label": "Stages"
+  },
+  {
+   "fieldname": "stages_section",
+   "fieldtype": "Section Break",
+   "label": "Stages"
+  },
+  {
+   "fieldname": "stages",
+   "fieldtype": "Table",
+   "label": "Stages",
+   "options": "Cycle Stage",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tasks_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tasks"
+  },
+  {
+   "fieldname": "tasks_section",
+   "fieldtype": "Section Break",
+   "label": "Tasks"
+  },
+  {
+   "fieldname": "tasks",
+   "fieldtype": "Table",
+   "label": "Tasks",
+   "options": "Cycle Task"
+  },
+  {
+   "fieldname": "inputs_tab",
+   "fieldtype": "Tab Break",
+   "label": "Inputs"
+  },
+  {
+   "fieldname": "inputs_section",
+   "fieldtype": "Section Break",
+   "label": "Inputs"
+  },
+  {
+   "fieldname": "inputs",
+   "fieldtype": "Table",
+   "label": "Inputs",
+   "options": "Cycle Input"
+  }
+ ],
+ "module": "GrowOps",
+ "name": "Cycle Template",
+ "autoname": "format:{company}-{template_name}",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "template_name,commodity,variant,tray_item",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "title_field": "template_name",
+ "track_changes": 1
+}

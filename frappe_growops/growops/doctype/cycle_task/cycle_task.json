@@ -1,0 +1,57 @@
+{
+ "actions": [],
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "stage_name",
+  "task_name",
+  "task_type",
+  "role",
+  "due_offset_days",
+  "is_mandatory"
+ ],
+ "fields": [
+  {
+   "fieldname": "stage_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Stage Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "task_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Task Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "task_type",
+   "fieldtype": "Select",
+   "label": "Task Type",
+   "options": "\nGeneral\nInspection\nWatering\nFeeding\nTreatment\nTransfer\nHarvest\nCleaning\nQuality Check\nOther"
+  },
+  {
+   "fieldname": "role",
+   "fieldtype": "Data",
+   "label": "Responsible Role"
+  },
+  {
+   "fieldname": "due_offset_days",
+   "fieldtype": "Int",
+   "label": "Due Offset (Days)"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_mandatory",
+   "fieldtype": "Check",
+   "label": "Is Mandatory"
+  }
+ ],
+ "istable": 1,
+ "module": "GrowOps",
+ "name": "Cycle Task",
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

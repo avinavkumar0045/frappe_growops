@@ -1,0 +1,26 @@
+[
+  {
+    "doctype": "Role",
+    "name": "GrowOps Manager",
+    "role_name": "GrowOps Manager",
+    "desk_access": 1,
+    "is_custom": 1,
+    "disabled": 0
+  },
+  {
+    "doctype": "Role",
+    "name": "GrowOps Operator",
+    "role_name": "GrowOps Operator",
+    "desk_access": 1,
+    "is_custom": 1,
+    "disabled": 0
+  },
+  {
+    "doctype": "Role",
+    "name": "GrowOps Viewer",
+    "role_name": "GrowOps Viewer",
+    "desk_access": 1,
+    "is_custom": 1,
+    "disabled": 0
+  }
+]

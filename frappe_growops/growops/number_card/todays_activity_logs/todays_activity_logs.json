@@ -1,0 +1,21 @@
+{
+ "creation": "2026-06-29 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Grow Activity Log",
+ "dynamic_filters_json": "[[\"Grow Activity Log\",\"company\",\"=\",\"frappe.defaults.get_user_default(\\\"Company\\\")\"],[\"Grow Activity Log\",\"activity_date\",\"=\",\"frappe.datetime.get_today()\"]]",
+ "filters_json": "[]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Today's Activity Logs",
+ "modified": "2026-06-29 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "GrowOps",
+ "name": "Today's Activity Logs",
+ "owner": "Administrator",
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

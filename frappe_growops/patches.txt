@@ -1,0 +1,7 @@
+[pre_model_sync]
+frappe_growops.patches.v0_0.rename_nursery_domain_to_growops
+
+[post_model_sync]
+frappe_growops.patches.v0_0.add_nursery_tray_item_fields
+frappe_growops.patches.v0_0.remove_obsolete_tray_item_fields
+frappe_growops.patches.v0_0.migrate_growops_renamed_fields

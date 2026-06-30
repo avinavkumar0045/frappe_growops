@@ -1,0 +1,267 @@
+{
+ "charts": [
+  {
+   "chart_name": "Grow Plan Status Overview",
+   "label": "Grow Plan Status Overview"
+  },
+  {
+   "chart_name": "Grow Batch Status Overview",
+   "label": "Grow Batch Status Overview"
+  }
+ ],
+ "content": "[{\"id\":\"growops_header_metrics\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Operations Snapshot</b></span>\",\"col\":12}},{\"id\":\"growops_card_plan\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Planning Grow Plans\",\"col\":3}},{\"id\":\"growops_card_active\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Active Grow Batches\",\"col\":3}},{\"id\":\"growops_card_ready\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Ready for Receipt Batches\",\"col\":3}},{\"id\":\"growops_card_logs\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Today's Activity Logs\",\"col\":3}},{\"id\":\"growops_spacer_one\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"growops_header_charts\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Plan and Execution Trends</b></span>\",\"col\":12}},{\"id\":\"growops_chart_plans\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Grow Plan Status Overview\",\"col\":6}},{\"id\":\"growops_chart_batches\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Grow Batch Status Overview\",\"col\":6}},{\"id\":\"growops_spacer_two\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"growops_header_start\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Start Here</b></span>\",\"col\":12}},{\"id\":\"growops_shortcut_plan\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grow Plan\",\"col\":3}},{\"id\":\"growops_shortcut_batch\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grow Batch\",\"col\":3}},{\"id\":\"growops_shortcut_log\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Grow Activity Log\",\"col\":3}},{\"id\":\"growops_shortcut_template\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cycle Template\",\"col\":3}},{\"id\":\"growops_spacer_three\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"growops_header_links\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Explore</b></span>\",\"col\":12}},{\"id\":\"growops_card_daily\",\"type\":\"card\",\"data\":{\"card_name\":\"Daily Operations\",\"col\":4}},{\"id\":\"growops_card_planning\",\"type\":\"card\",\"data\":{\"card_name\":\"Planning and Inventory\",\"col\":4}},{\"id\":\"growops_card_setup\",\"type\":\"card\",\"data\":{\"card_name\":\"Setup and Masters\",\"col\":4}},{\"id\":\"growops_card_reports\",\"type\":\"card\",\"data\":{\"card_name\":\"Reports\",\"col\":4}}]",
+ "creation": "2026-06-30 18:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "agriculture",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "GrowOps",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Daily Operations",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Grow Batch",
+   "link_count": 0,
+   "link_to": "Grow Batch",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Grow Activity Log",
+   "link_count": 0,
+   "link_to": "Grow Activity Log",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Stock Entry",
+   "link_count": 0,
+   "link_to": "Stock Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Planning and Inventory",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Grow Plan",
+   "link_count": 0,
+   "link_to": "Grow Plan",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Material Request",
+   "link_count": 0,
+   "link_to": "Material Request",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Stock Entry",
+   "link_count": 0,
+   "link_to": "Stock Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup and Masters",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cycle Template",
+   "link_count": 0,
+   "link_to": "Cycle Template",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Production Site",
+   "link_count": 0,
+   "link_to": "Production Site",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Production Unit",
+   "link_count": 0,
+   "link_to": "Production Unit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Commodity",
+   "link_count": 0,
+   "link_to": "Commodity",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Variant",
+   "link_count": 0,
+   "link_to": "Variant",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "GrowOps Settings",
+   "link_count": 0,
+   "link_to": "GrowOps Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 0,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Grow Plan Summary",
+   "link_count": 0,
+   "link_to": "Grow Plan Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Grow Batch Summary",
+   "link_count": 0,
+   "link_to": "Grow Batch Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-30 16:54:55.596934",
+ "modified_by": "Administrator",
+ "module": "GrowOps",
+ "name": "GrowOps",
+ "number_cards": [
+  {
+   "label": "Planning Grow Plans",
+   "number_card_name": "Planning Grow Plans"
+  },
+  {
+   "label": "Active Grow Batches",
+   "number_card_name": "Active Grow Batches"
+  },
+  {
+   "label": "Ready for Receipt Batches",
+   "number_card_name": "Ready for Receipt Batches"
+  },
+  {
+   "label": "Today's Activity Logs",
+   "number_card_name": "Today's Activity Logs"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "GrowOps Manager"
+  },
+  {
+   "role": "GrowOps Operator"
+  },
+  {
+   "role": "GrowOps Viewer"
+  }
+ ],
+ "sequence_id": 12.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Grow Plan",
+   "link_to": "Grow Plan",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Grow Batch",
+   "link_to": "Grow Batch",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Grow Activity Log",
+   "link_to": "Grow Activity Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Cycle Template",
+   "link_to": "Cycle Template",
+   "type": "DocType"
+  }
+ ],
+ "title": "GrowOps"
+}

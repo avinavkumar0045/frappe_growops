@@ -1,0 +1,283 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "planning_tab",
+  "demand_reservation_section",
+  "reserve_sales_order_demand_on",
+  "column_break_planning",
+  "require_tray_availability_for_release",
+  "require_material_availability_for_release",
+  "allow_release_with_exceptions",
+  "allow_over_allocation",
+  "vocabulary_tab",
+  "vertical_model_section",
+  "default_vertical",
+  "commodity_label",
+  "variant_label",
+  "column_break_vocabulary",
+  "production_site_label",
+  "production_unit_label",
+  "cycle_template_label",
+  "grow_plan_label",
+  "grow_batch_label",
+  "lifecycle_tab",
+  "plan_lifecycle_section",
+  "activate_batches_on_plan_release",
+  "close_plan_only_after_all_batches_stocked",
+  "require_production_unit_before_release",
+  "column_break_lifecycle",
+  "close_batch_after_stock_receipt",
+  "require_stock_receipt_before_batch_close",
+  "inventory_tab",
+  "inventory_section",
+  "enable_stock_integration",
+  "ready_stock_entry_type",
+  "auto_create_ready_stock_entry",
+  "column_break_inventory",
+  "auto_submit_ready_stock_entry",
+  "require_ready_qty_before_stock_entry"
+ ],
+ "fields": [
+  {
+   "fieldname": "planning_tab",
+   "fieldtype": "Tab Break",
+   "label": "Planning"
+  },
+  {
+   "fieldname": "demand_reservation_section",
+   "fieldtype": "Section Break",
+   "label": "Demand Reservation"
+  },
+  {
+   "default": "Submitted",
+   "fieldname": "reserve_sales_order_demand_on",
+   "fieldtype": "Select",
+   "label": "Reserve Sales Order Demand On",
+   "options": "Draft\nSubmitted",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_planning",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "require_tray_availability_for_release",
+   "fieldtype": "Check",
+   "label": "Require Tray Availability For Release"
+  },
+  {
+   "default": "1",
+   "fieldname": "require_material_availability_for_release",
+   "fieldtype": "Check",
+   "label": "Require Material Availability For Release"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_release_with_exceptions",
+   "fieldtype": "Check",
+   "label": "Allow Release With Exceptions"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_over_allocation",
+   "fieldtype": "Check",
+   "label": "Allow Over Allocation"
+  },
+  {
+   "fieldname": "vocabulary_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vocabulary"
+  },
+  {
+   "fieldname": "vertical_model_section",
+   "fieldtype": "Section Break",
+   "label": "Vertical Defaults"
+  },
+  {
+   "default": "Nursery",
+   "fieldname": "default_vertical",
+   "fieldtype": "Select",
+   "label": "Default Vertical",
+   "options": "Nursery\nTissue Culture\nProtected Cultivation\nSoilless Cultivation\nAquaculture\nSericulture\nOther",
+   "reqd": 1
+  },
+  {
+   "default": "Crop",
+   "fieldname": "commodity_label",
+   "fieldtype": "Data",
+   "label": "Commodity Label",
+   "reqd": 1
+  },
+  {
+   "default": "Variety",
+   "fieldname": "variant_label",
+   "fieldtype": "Data",
+   "label": "Variant Label",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_vocabulary",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Nursery Site",
+   "fieldname": "production_site_label",
+   "fieldtype": "Data",
+   "label": "Production Site Label",
+   "reqd": 1
+  },
+  {
+   "default": "Nursery Zone",
+   "fieldname": "production_unit_label",
+   "fieldtype": "Data",
+   "label": "Production Unit Label",
+   "reqd": 1
+  },
+  {
+   "default": "Cycle Template",
+   "fieldname": "cycle_template_label",
+   "fieldtype": "Data",
+   "label": "Cycle Template Label",
+   "reqd": 1
+  },
+  {
+   "default": "Grow Plan",
+   "fieldname": "grow_plan_label",
+   "fieldtype": "Data",
+   "label": "Grow Plan Label",
+   "reqd": 1
+  },
+  {
+   "default": "Grow Batch",
+   "fieldname": "grow_batch_label",
+   "fieldtype": "Data",
+   "label": "Grow Batch Label",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lifecycle_tab",
+   "fieldtype": "Tab Break",
+   "label": "Lifecycle"
+  },
+  {
+   "fieldname": "plan_lifecycle_section",
+   "fieldtype": "Section Break",
+   "label": "Plan and Batch Lifecycle"
+  },
+  {
+   "default": "0",
+   "fieldname": "activate_batches_on_plan_release",
+   "fieldtype": "Check",
+   "label": "Activate Batches On Plan Release"
+  },
+  {
+   "default": "1",
+   "fieldname": "close_plan_only_after_all_batches_stocked",
+   "fieldtype": "Check",
+   "label": "Close Plan Only After All Batches Are Stocked"
+  },
+  {
+   "default": "1",
+   "fieldname": "require_production_unit_before_release",
+   "fieldtype": "Check",
+   "label": "Require Production Unit Before Release"
+  },
+  {
+   "fieldname": "column_break_lifecycle",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "close_batch_after_stock_receipt",
+   "fieldtype": "Check",
+   "label": "Close Batch After Stock Receipt"
+  },
+  {
+   "default": "1",
+   "fieldname": "require_stock_receipt_before_batch_close",
+   "fieldtype": "Check",
+   "label": "Require Stock Receipt Before Batch Close"
+  },
+  {
+   "fieldname": "inventory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Inventory"
+  },
+  {
+   "fieldname": "inventory_section",
+   "fieldtype": "Section Break",
+   "label": "Ready Stock Receipt"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_stock_integration",
+   "fieldtype": "Check",
+   "label": "Enable Stock Integration"
+  },
+  {
+   "default": "Material Receipt",
+   "fieldname": "ready_stock_entry_type",
+   "fieldtype": "Select",
+   "label": "Ready Stock Entry Type",
+   "options": "Material Receipt",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_create_ready_stock_entry",
+   "fieldtype": "Check",
+   "label": "Auto Create Ready Stock Entry"
+  },
+  {
+   "fieldname": "column_break_inventory",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_submit_ready_stock_entry",
+   "fieldtype": "Check",
+   "label": "Auto Submit Ready Stock Entry"
+  },
+  {
+   "default": "0",
+   "fieldname": "require_ready_qty_before_stock_entry",
+   "fieldtype": "Check",
+   "label": "Require Ready Qty Before Stock Entry"
+  }
+ ],
+ "issingle": 1,
+ "module": "GrowOps",
+ "name": "GrowOps Settings",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

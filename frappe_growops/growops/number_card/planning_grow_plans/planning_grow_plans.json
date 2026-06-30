@@ -1,0 +1,21 @@
+{
+ "creation": "2026-06-29 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Grow Plan",
+ "dynamic_filters_json": "[[\"Grow Plan\",\"company\",\"=\",\"frappe.defaults.get_user_default(\\\"Company\\\")\"]]",
+ "filters_json": "[[\"Grow Plan\",\"status\",\"=\",\"Planning\"]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Planning Grow Plans",
+ "modified": "2026-06-29 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "GrowOps",
+ "name": "Planning Grow Plans",
+ "owner": "Administrator",
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Weekly",
+ "type": "Document Type"
+}

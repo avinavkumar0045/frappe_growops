@@ -1,0 +1,410 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:GB-{#####}",
+ "creation": "2026-06-30 10:36:23.210769",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "overview_tab",
+  "batch_dashboard_section",
+  "batch_dashboard_html",
+  "identity_section",
+  "grow_plan",
+  "plan_item_reference",
+  "vertical",
+  "company",
+  "column_break_identity",
+  "commodity",
+  "variant",
+  "item_code",
+  "cycle_template",
+  "growth_summary_section",
+  "growth_html",
+  "site_section",
+  "production_site",
+  "production_unit",
+  "warehouse",
+  "sowing_date",
+  "expected_ready_date",
+  "uom",
+  "column_break_tytl",
+  "status",
+  "current_stage",
+  "planned_qty",
+  "actual_sown_qty",
+  "ready_qty",
+  "loss_qty",
+  "grow_plan_line",
+  "current_stage_sequence",
+  "inventory_tab",
+  "inventory_section",
+  "stock_entry",
+  "stock_entry_status",
+  "tray_section",
+  "tray_item",
+  "tray_cell_count",
+  "tray_qty_reserved",
+  "tray_source_warehouse",
+  "tray_status",
+  "tray_hold_days",
+  "tray_release_stage",
+  "expected_tray_release_date",
+  "actual_tray_release_date",
+  "workflow_tab",
+  "stage_logs_section",
+  "stage_logs",
+  "tasks_section",
+  "batch_tasks",
+  "notes_tab",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "identity_section",
+   "fieldtype": "Section Break",
+   "label": "Batch Basics"
+  },
+  {
+   "fieldname": "vertical",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Vertical",
+   "options": "Nursery\nTissue Culture\nProtected Cultivation\nSoilless Cultivation\nAquaculture\nSericulture\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "grow_plan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Source Plan",
+   "options": "Grow Plan"
+  },
+  {
+   "fieldname": "plan_item_reference",
+   "fieldtype": "Data",
+   "label": "Plan Item Reference",
+   "read_only": 1
+  },
+  {
+   "fieldname": "grow_plan_line",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Grow Plan Line",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_identity",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "commodity",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Crop",
+   "options": "Commodity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "variant",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Variety",
+   "options": "Variant",
+   "reqd": 1
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Output Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "cycle_template",
+   "fieldtype": "Link",
+   "label": "Cycle Template",
+   "options": "Cycle Template",
+   "reqd": 1
+  },
+  {
+   "fieldname": "site_section",
+   "fieldtype": "Section Break",
+   "label": "Where and When"
+  },
+  {
+   "fieldname": "tray_item",
+   "fieldtype": "Link",
+   "label": "Nursery Tray Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "tray_cell_count",
+   "fieldtype": "Int",
+   "label": "Nursery Tray Cell Count",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tray_qty_reserved",
+   "fieldtype": "Float",
+   "label": "Nursery Trays Reserved"
+  },
+  {
+   "fieldname": "tray_source_warehouse",
+   "fieldtype": "Link",
+   "label": "Nursery Tray Source Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "tray_status",
+   "fieldtype": "Select",
+   "label": "Nursery Tray Status",
+   "options": "\nReserved\nIn Use\nReleased\nCancelled",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "tray_hold_days",
+   "fieldtype": "Int",
+   "label": "Nursery Tray Hold Days"
+  },
+  {
+   "fieldname": "tray_release_stage",
+   "fieldtype": "Data",
+   "label": "Nursery Tray Release Stage"
+  },
+  {
+   "fieldname": "expected_tray_release_date",
+   "fieldtype": "Date",
+   "label": "Expected Nursery Tray Release Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "actual_tray_release_date",
+   "fieldtype": "Date",
+   "label": "Actual Nursery Tray Release Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "production_site",
+   "fieldtype": "Link",
+   "label": "Production Site",
+   "options": "Production Site",
+   "reqd": 1
+  },
+  {
+   "fieldname": "production_unit",
+   "fieldtype": "Link",
+   "label": "Production Unit",
+   "options": "Production Unit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "WIP Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "sowing_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expected_ready_date",
+   "fieldtype": "Date",
+   "label": "Expected Completion Date"
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "label": "Output UOM",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "planned_qty",
+   "fieldtype": "Float",
+   "label": "Planned Output Qty"
+  },
+  {
+   "fieldname": "actual_sown_qty",
+   "fieldtype": "Float",
+   "label": "Actual Start Qty"
+  },
+  {
+   "fieldname": "ready_qty",
+   "fieldtype": "Float",
+   "label": "Ready Output Qty"
+  },
+  {
+   "fieldname": "loss_qty",
+   "fieldtype": "Float",
+   "label": "Loss Qty"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Batch State",
+   "options": "Planned\nActive\nReady for Receipt\nStocked\nClosed\nOn Hold\nCancelled"
+  },
+  {
+   "fieldname": "current_stage",
+   "fieldtype": "Data",
+   "label": "Current Step",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_stage_sequence",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Current Stage Sequence",
+   "read_only": 1
+  },
+  {
+   "fieldname": "batch_dashboard_section",
+   "fieldtype": "Section Break",
+   "label": "Execution Summary"
+  },
+  {
+   "fieldname": "batch_dashboard_html",
+   "fieldtype": "HTML",
+   "label": "Batch Dashboard"
+  },
+  {
+   "fieldname": "growth_summary_section",
+   "fieldtype": "Section Break",
+   "label": "Current Work"
+  },
+  {
+   "fieldname": "growth_html",
+   "fieldtype": "HTML",
+   "label": "Current Work"
+  },
+  {
+   "fieldname": "tray_section",
+   "fieldtype": "Section Break",
+   "label": "Nursery Tray Details"
+  },
+  {
+   "fieldname": "workflow_tab",
+   "fieldtype": "Tab Break",
+   "label": "History"
+  },
+  {
+   "fieldname": "inventory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Inventory"
+  },
+  {
+   "fieldname": "inventory_section",
+   "fieldtype": "Section Break",
+   "label": "Inventory"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "stock_entry",
+   "fieldtype": "Link",
+   "label": "Stock Entry",
+   "options": "Stock Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "stock_entry_status",
+   "fieldtype": "Data",
+   "label": "Inventory Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "stage_logs_section",
+   "fieldtype": "Section Break",
+   "label": "Stage History"
+  },
+  {
+   "fieldname": "stage_logs",
+   "fieldtype": "Table",
+   "label": "Stage Logs",
+   "options": "Grow Batch Stage Log",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tasks_section",
+   "fieldtype": "Section Break",
+   "label": "Task History"
+  },
+  {
+   "fieldname": "batch_tasks",
+   "fieldtype": "Table",
+   "label": "Task History",
+   "options": "Grow Batch Task"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "column_break_tytl",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "links": [],
+ "modified": "2026-06-30 10:44:22.876998",
+ "modified_by": "Administrator",
+ "module": "GrowOps",
+ "name": "Grow Batch",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "grow_plan,commodity,variant,current_stage,tray_item",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

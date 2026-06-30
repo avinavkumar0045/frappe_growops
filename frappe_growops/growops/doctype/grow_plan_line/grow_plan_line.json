@@ -1,0 +1,178 @@
+{
+ "actions": [],
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item_code",
+  "commodity",
+  "variant",
+  "cycle_template",
+  "tray_item",
+  "tray_cell_count",
+  "trays_required",
+  "tray_source_warehouse",
+  "tray_available_qty",
+  "tray_shortage_qty",
+  "earliest_tray_available_date",
+  "planned_qty",
+  "pending_qty",
+  "uom",
+  "expected_ready_date",
+  "production_unit",
+  "warehouse",
+  "linked_batch_count",
+  "execution_status",
+  "grow_batch",
+  "item_reference"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ERPNext Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "commodity",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Crop",
+   "options": "Commodity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "variant",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Variety",
+   "options": "Variant",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cycle_template",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cycle Template",
+   "options": "Cycle Template",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tray_item",
+   "fieldtype": "Link",
+   "label": "Nursery Tray Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "tray_cell_count",
+   "fieldtype": "Int",
+   "label": "Nursery Tray Cell Count",
+   "read_only": 1
+  },
+  {
+   "fieldname": "trays_required",
+   "fieldtype": "Float",
+   "label": "Nursery Trays Required",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tray_source_warehouse",
+   "fieldtype": "Link",
+   "label": "Nursery Tray Source Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "tray_available_qty",
+   "fieldtype": "Float",
+   "label": "Nursery Tray Available Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tray_shortage_qty",
+   "fieldtype": "Float",
+   "label": "Nursery Tray Shortage Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "earliest_tray_available_date",
+   "fieldtype": "Date",
+   "label": "Earliest Nursery Tray Available Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "planned_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Planned Qty",
+   "reqd": 1
+  },
+  {
+   "fieldname": "pending_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Pending Qty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "UOM",
+   "options": "UOM",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expected_ready_date",
+   "fieldtype": "Date",
+   "label": "Expected Ready Date"
+  },
+  {
+   "fieldname": "production_unit",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Production Unit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "linked_batch_count",
+   "fieldtype": "Int",
+   "label": "Linked Batch Count",
+   "read_only": 1
+  },
+  {
+   "fieldname": "execution_status",
+   "fieldtype": "Data",
+   "label": "Execution Status",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "grow_batch",
+   "fieldtype": "Link",
+   "label": "Grow Batch",
+   "options": "Grow Batch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "item_reference",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Item Reference",
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "module": "GrowOps",
+ "name": "Grow Plan Line",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}
